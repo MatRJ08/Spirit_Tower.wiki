@@ -17,8 +17,8 @@
 1.  Yo como desarrollador quiero que el jugador tenga vida para agregarle dificultad al juego
 
 1. Yo como desarrollador quiero que el jugador pueda moverse para que pueda recorrer el juego
-> * Crear Movimiento Cuadriculado
-> * Crear Colisiones
+> 1. Crear Movimiento Cuadriculado
+> 1. Crear Colisiones
 
 1. Yo como jugador quiero tener armas para poder atacar y defenderme
 
