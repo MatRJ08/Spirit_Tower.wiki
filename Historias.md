@@ -12,7 +12,7 @@
 > 1. Enviar, recibir y utilizar informacion entre el cliente y el servidor
 
 
-1.  Yo como usuario quiero tener un puntaje para saber como voy progresando
+6.  Yo como usuario quiero tener un puntaje para saber como voy progresando
 
 1.  Yo como desarrollador quiero que el jugador tenga vida para agregarle dificultad al juego
 
@@ -20,7 +20,7 @@
 > 1. Crear Movimiento Cuadriculado
 > 1. Crear Colisiones
 
-1. Yo como jugador quiero tener armas para poder atacar y defenderme
+9. Yo como jugador quiero tener armas para poder atacar y defenderme
 
 1. Yo como desarrollador quiero tener espectros enemigos para añadirle dificultad al juego
 
