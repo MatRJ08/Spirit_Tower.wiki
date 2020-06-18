@@ -8,6 +8,8 @@
 
 
 1.  Yo como desarrollador quiero que el servidor maneje una pequeña interfaz en consola para poder visualizar lo que está pasando en el juego en el momento que envía información al cliente.
+> * Crear conexion cliente(C#)-servidor(c++)
+> * Enviar, recibir y utilizar informacion entre el cliente y el servidor
 
 
 1.  Yo como usuario quiero tener un puntaje para saber como voy progresando
