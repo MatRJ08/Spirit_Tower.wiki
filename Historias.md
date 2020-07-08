@@ -48,8 +48,6 @@
 
 1. Yo como desarrollador quiero agregar un templo de 5 pisos para agregar un mapa el cual el jugador pueda recorrer
 
-1. Yo como jugador quiero poder moverme mediante una escalera para avanzar al siguiente nivel
-
 1. Yo como desarrollador quiero utilizar algoritmos genéticos para definir los enemigos de los pisos superiores
 
 1. Yo como desarrollador quiero agregar un “ojo espectral” para agregarle dificultad al juego
