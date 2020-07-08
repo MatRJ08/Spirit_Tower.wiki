@@ -1,0 +1,1 @@
+![Distribucion por criticalidad](https://github.com/MatRJ08/Spirit_Tower/blob/master/Wiki/Criticalidad.png "Criticalidad")
