@@ -1,1 +1,1 @@
-as
+![](https://github.com/MatRJ08/Spirit_Tower/blob/master/Wiki/Diagrama%20de%20arquitectura.png)
