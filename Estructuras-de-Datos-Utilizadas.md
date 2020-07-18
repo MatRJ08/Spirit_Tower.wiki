@@ -17,10 +17,24 @@ En el cliente se utilizan listas enlazadas como una cola; en esta se almacenan e
 
 ## Servidor (C++) 
 
-En el servidor se usan listas enlazadas para almacenar las instancias de los objetos del juego y en los algoritmos de pathfinding y backtracking.
+En el servidor se usan listas enlazadas para almacenar las rutas encontradas en los algoritmos de pathfinding y backtracking.
 
 ### Estructura 
 **Atributos:** 
+1. `*front`: Primer nodo de la lista
+2. `_size`: Tamaño de la lista
 
 **Métodos:** 
-
+1. `push_back(string dato)`: Agrega un nodo con el dato ingresado al final de la lista
+2. `push_front(string dato)`: Agrega un nodo con el dato ingresado al frente de la lista
+3. `pop_back()`: Elimina un nodo al final de la lista
+4. `pop_front()`: Elimina un nodo al inicio de la lista
+5. `get(string dato)`: Retorna el nodo con el dato ingresado
+6. `get_index(int index)`: Retorna el dato del nodo en el índice indicado
+7. `insert(int index, string dato)`: Inserta un nodo en el índice indicado
+8. `remove(string dato)`: Remueve un nodo que contenga el dato indicado
+9. `remove_at(int index)`: Remueve un nodo en el índice indicado
+9. `size()`: Retorna el tamaño de la lista
+9. `print_lista()`: Imprime cada dato de la lista
+9. `empty()`: Verifica si la lista esta vacía
+9. `contains(string elem)`: Verifica si la lista contiene un nodo con el dato indicado
