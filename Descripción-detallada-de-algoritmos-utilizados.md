@@ -1,1 +1,7 @@
-.
+# Backtracking
+
+Este algoritmo se utiliza para encontrar el camino de vuelta a la ruta de los enemigos, mediante el método `Backtracking_Search` en donde se pasa como parámetro una matriz que corresponde al mapa del juego, las coordenadas actuales, utilizando el método `Backtracking_solver` al cual se le pasa como parámetros el mapa del juego, las coordenadas actuales y una lista vacía que corresponde a la solución.
+
+En `Backtracking_Solver`, primero se verifica si las coordenadas actuales son el objetivo, de ser así, se agregan las coordenadas a la lista que contiene la solución y se retorna true; de lo contrario, se verifica si las coordenadas actuales son validas mediante el método `is_safe_Bt`, si estas no son validas se retorna false, si son validas, se agregan las coordenadas actuales como parte de la solución, y a continuación se verifica mediante el mismo método `Backtracking_Solver` si las posiciones adyacentes son válidas. 
+
+En el método `is_safe_Bt`, pasando el mapa como una matriz y las coordenadas actuales en los parametros, se verifica si las coordenadas actuales corresponden a una celda válida para movimiento en el mapa, si es válido se retorna true, de lo contrario se retorna false.
