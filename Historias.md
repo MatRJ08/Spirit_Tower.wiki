@@ -6,19 +6,13 @@
 
 1.  Yo como desarrollador quiero que la lógica del juego este en un servidor para que aloje los algoritmos principales y la ubicación del jugador 
 
-
 1.  Yo como desarrollador quiero que el servidor maneje una pequeña interfaz en consola para poder visualizar lo que está pasando en el juego en el momento que envía información al cliente.
-> 1. Crear conexion cliente(C#)-servidor(C++)
-> 1. Enviar, recibir y utilizar informacion entre el cliente y el servidor
-
 
 6.  Yo como usuario quiero tener un puntaje para saber como voy progresando
 
 1.  Yo como desarrollador quiero que el jugador tenga vida para agregarle dificultad al juego
 
 1. Yo como desarrollador quiero que el jugador pueda moverse para que pueda recorrer el juego
-> 1. Crear Movimiento Cuadriculado
-> 1. Crear Colisiones
 
 9. Yo como jugador quiero tener armas para poder atacar y defenderme
 
